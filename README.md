@@ -159,6 +159,76 @@ Replace `<lab-ip>` with your own lab machine's address. Replace `example.com` on
 | 4 | Jan 24 | PrivEsc and Hardening | Enum4linux, Hydra, John/Hashcat, PEAS | Write-up and checklist | ⬜ |
 | 5 | Jan 31 | Incident Response Playbook | Volatility, Autopsy, YARA, CyberChef, Python | IOCs and timeline | ⬜ |
 
+## 📊 Progress Tracker
+ 
+Status: ⬜ Not started · 🟨 In progress · ✅ Done
+ 
+### Week 1: Reconnaissance and Network Discovery
+ 
+| # | Date | Tool | Status |
+|---|------|------|--------|
+| 1 | Jan 1 | Nmap | ⬜ |
+| 2 | Jan 2 | Netcat | ⬜ |
+| 3 | Jan 2 | WHOIS / Dig | ⬜ |
+ 
+### Week 2: Web Recon, Scanning and Interception
+ 
+| # | Date | Tool | Status |
+|---|------|------|--------|
+| 4 | Jan 4 | Sublist3r / Amass | ⬜ |
+| 5 | Jan 5 | theHarvester | ⬜ |
+| 6 | Jan 6 | Gobuster | ⬜ |
+| 7 | Jan 7 | Nikto | ⬜ |
+| 8 | Jan 8 | Burp Suite Community | ⬜ |
+| 9 | Jan 9 | SQLmap | ⬜ |
+| 10 | Jan 9 | OWASP ZAP | ⬜ |
+ 
+### Week 3: Packet Analysis, Traffic and SIEM
+ 
+| # | Date | Tool | Status |
+|---|------|------|--------|
+| 11 | Jan 11 | Wireshark | ⬜ |
+| 12 | Jan 12 | tcpdump | ⬜ |
+| 13 | Jan 13 | Zeek | ⬜ |
+| 14 | Jan 14 | Suricata | ⬜ |
+| 15 | Jan 15 | Splunk Free | ⬜ |
+| 16 | Jan 16 | Wazuh | ⬜ |
+| 17 | Jan 16 | Sysmon | ⬜ |
+ 
+### Week 4: Passwords, Exploitation and Enumeration
+ 
+| # | Date | Tool | Status |
+|---|------|------|--------|
+| 18 | Jan 18 | Hydra | ⬜ |
+| 19 | Jan 19 | John the Ripper | ⬜ |
+| 20 | Jan 20 | Hashcat | ⬜ |
+| 21 | Jan 21 | Metasploit Framework | ⬜ |
+| 22 | Jan 22 | Enum4linux | ⬜ |
+| 23 | Jan 23 | BloodHound | ⬜ |
+| 24 | Jan 23 | LinPEAS / WinPEAS | ⬜ |
+ 
+### Week 5: Forensics, Malware Basics and Capstone
+ 
+| # | Date | Tool | Status |
+|---|------|------|--------|
+| 25 | Jan 25 | Volatility 3 | ⬜ |
+| 26 | Jan 26 | Autopsy | ⬜ |
+| 27 | Jan 27 | FTK Imager | ⬜ |
+| 28 | Jan 28 | YARA | ⬜ |
+| 29 | Jan 29 | Ghidra | ⬜ |
+| 30 | Jan 30 | CyberChef + Python (Scapy / Requests) | ⬜ |
+ 
+## 🚀 Sunday Projects
+ 
+| Project | Date | Description | Status |
+|---------|------|-------------|--------|
+| 1 | Jan 3 | Automated Basic Recon Script | ⬜ |
+| 2 | Jan 10 | Mini Web App Recon and Audit Report | ⬜ |
+| 3 | Jan 17 | Home-Lab Traffic and Alert Detection Dashboard | ⬜ |
+| 4 | Jan 24 | Local Lab PrivEsc and Hardening Checklist | ⬜ |
+| 5 | Jan 31 | Incident Response and Malware Triage Playbook | ⬜ |
+ 
+
 ## 🤝 How to Follow Along
 
 1. ⭐ **Star** this repo to find it again
